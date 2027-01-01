@@ -48,8 +48,3 @@ This notebook uses two public datasets for separate analyses:
 - Additional average transaction value by age-group visualisation
 - Business recommendations and limitations
 
-## Important before submission
-- Add your own name/required internship details if appropriate.
-- Review the notebook and complete chart observations in your own words.
-- Verify the outputs and screenshots.
-- Do not claim that the two datasets are a single combined dataset.
